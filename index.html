@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manasa Manoj | AI & Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Manasa Manoj – AI & Data Science student specialized in Python, Machine Learning, and healthcare diagnostics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated background canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-text">MM</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Available for Opportunities</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Manasa</span>
+        <span class="name-line gradient-text">Manoj</span>
+      </h1>
+      <p class="hero-title">AI &amp; Data Science Student</p>
+      <p class="hero-subtitle">Specialized in <span class="highlight">Python</span> &amp; <span class="highlight">Machine Learning</span></p>
+      <p class="hero-description">
+        Building intelligent systems for real-world medical and psychological applications.
+        Passionate about turning data into impactful solutions.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value">8.2</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-value">2+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-value">3</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-outer">
+          <div class="avatar-inner">
+            <div class="avatar-icon">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="35" r="22" fill="url(#grad1)"/>
+                <path d="M10 90 C10 65 90 65 90 90" fill="url(#grad1)"/>
+                <defs>
+                  <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#7c3aed"/>
+                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="orbit orbit-1">
+          <div class="orbit-dot" title="Python">🐍</div>
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot" title="ML">🤖</div>
+        </div>
+        <div class="orbit orbit-3">
+          <div class="orbit-dot" title="Data">📊</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I'm an Undergraduate <strong>Artificial Intelligence and Data Science</strong> student 
+            with hands-on experience in machine learning and healthcare diagnostics.
+          </p>
+          <p>
+            Skilled in Python and data analysis, I focus on developing intelligent systems for 
+            real-world medical and psychological applications. My work bridges the gap between 
+            cutting-edge AI research and practical solutions.
+          </p>
+          <div class="about-details">
+            <div class="detail-row">
+              <span class="detail-icon">🎓</span>
+              <div>
+                <strong>B.Tech in AI &amp; Data Science</strong>
+                <span>Dhanalakshmi Srinivasan Engineering College, TN</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon">📅</span>
+              <div>
+                <strong>2023 – 2027</strong>
+                <span>Currently in progress</span>
+              </div>
+            </div>
+            <div class="detail-row">
+              <span class="detail-icon">📍</span>
+              <div>
+                <strong>Calicut, Kerala</strong>
+                <span>Vaniparambath house, Vaikkilassery PO, Vadakara</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <div class="card-icon">🧠</div>
+            <h3>Machine Learning</h3>
+            <p>Building predictive models and intelligent systems using modern ML frameworks.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🏥</div>
+            <h3>Healthcare AI</h3>
+            <p>Applying AI to solve medical challenges like disease detection and diagnostics.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🧪</div>
+            <h3>Data Analysis</h3>
+            <p>Transforming raw data into meaningful insights using Python and analytics tools.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-icon">🔬</div>
+            <h3>Research</h3>
+            <p>Researching AI-based speech biomarker analysis for neurological conditions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">Technical Arsenal</h2>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skills-category reveal">
+          <h3 class="category-title">Technical Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Python</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Machine Learning</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>AI Concepts</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="72"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>SQL</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="68"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info">
+                <span>Data Structures</span>
+                <span class="skill-level">Intermediate</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="65"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category reveal">
+          <h3 class="category-title">Technologies & Tools</h3>
+          <div class="tech-chips">
+            <span class="tech-chip">NumPy</span>
+            <span class="tech-chip">Pandas</span>
+            <span class="tech-chip">MFCC Analysis</span>
+            <span class="tech-chip">Speech Processing</span>
+            <span class="tech-chip">DBMS</span>
+            <span class="tech-chip">Data Analytics</span>
+            <span class="tech-chip">Jenkins CI/CD</span>
+            <span class="tech-chip">GitHub</span>
+            <span class="tech-chip">Web Development</span>
+          </div>
+          <h3 class="category-title" style="margin-top: 2rem;">Languages</h3>
+          <div class="language-grid">
+            <div class="language-item">
+              <span class="lang-name">Malayalam</span>
+              <span class="lang-badge native">Native</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name">English</span>
+              <span class="lang-badge proficient">Proficient</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name">Tamil</span>
+              <span class="lang-badge good">Very Good</span>
+            </div>
+            <div class="language-item">
+              <span class="lang-name">German</span>
+              <span class="lang-badge beginner">C1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Key Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured reveal" id="project-parkinsons">
+          <div class="project-badge">Featured</div>
+          <div class="project-icon-wrap">
+            <div class="project-icon">🎙️</div>
+          </div>
+          <div class="project-body">
+            <h3>Voice &amp; Speech Diagnostic Tool</h3>
+            <p class="project-subtitle">Parkinson's Disease Detection</p>
+            <p class="project-desc">
+              Developed an AI-based tool for early disease identification via voice biomarker analysis. 
+              Leverages MFCC, Pitch, and Jitter features extracted from speech signals to detect 
+              Parkinson's disease with machine learning models.
+            </p>
+            <div class="project-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">Machine Learning</span>
+              <span class="p-tag">MFCC Analysis</span>
+              <span class="p-tag">Healthcare AI</span>
+              <span class="p-tag">Speech Processing</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card reveal" id="project-mindmood">
+          <div class="project-icon-wrap">
+            <div class="project-icon">🧠</div>
+          </div>
+          <div class="project-body">
+            <h3>Mind &amp; Mood Tracker</h3>
+            <p class="project-subtitle">Mental Health & Learning Tool</p>
+            <p class="project-desc">
+              Designed applications for psychological tracking and productivity enhancement. 
+              Monitors mood patterns and provides actionable insights to improve mental well-being.
+            </p>
+            <div class="project-tags">
+              <span class="p-tag">Python</span>
+              <span class="p-tag">Data Analysis</span>
+              <span class="p-tag">Psychology AI</span>
+              <span class="p-tag">Productivity</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">Internships &amp; Workshops</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal" id="exp-maitexa">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Python AI Intern</h3>
+                <p class="timeline-company">Maitexa Technologies, Calicut</p>
+              </div>
+              <span class="timeline-date">July 2025 – Aug 2025</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Completed intensive training in AI logic and Python programming.</li>
+              <li>Worked on data analysis tasks using NumPy and Pandas libraries.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="t-tag">Python</span>
+              <span class="t-tag">AI</span>
+              <span class="t-tag">NumPy</span>
+              <span class="t-tag">Pandas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="exp-iit">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card workshop-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Technical Workshop</h3>
+                <p class="timeline-company">IIT Madras</p>
+              </div>
+              <span class="timeline-tag-badge">Workshop</span>
+            </div>
+            <p>Website Development Training — hands-on practical sessions covering modern web technologies.</p>
+            <div class="timeline-tags">
+              <span class="t-tag">Web Development</span>
+              <span class="t-tag">IIT Madras</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="exp-kongu">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card workshop-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Technical Workshop</h3>
+                <p class="timeline-company">Kongunadu College</p>
+              </div>
+              <span class="timeline-tag-badge">Workshop</span>
+            </div>
+            <p>Jenkins CI/CD Automation — training on continuous integration and deployment pipelines.</p>
+            <div class="timeline-tags">
+              <span class="t-tag">Jenkins</span>
+              <span class="t-tag">CI/CD</span>
+              <span class="t-tag">DevOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title">Certifications &amp; Achievements</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal" id="ach-cloud">
+          <div class="ach-icon">☁️</div>
+          <div class="ach-body">
+            <span class="ach-provider">NPTEL</span>
+            <h3>Cloud Computing</h3>
+            <p>Certified in cloud infrastructure concepts and deployment strategies.</p>
+          </div>
+          <div class="ach-ribbon"></div>
+        </div>
+        <div class="achievement-card reveal" id="ach-llm">
+          <div class="ach-icon">🤖</div>
+          <div class="ach-body">
+            <span class="ach-provider">NPTEL</span>
+            <h3>Large Language Models</h3>
+            <p>Certified in LLM fundamentals, transformers, and modern NLP architectures.</p>
+          </div>
+          <div class="ach-ribbon"></div>
+        </div>
+        <div class="achievement-card reveal" id="ach-hackathon">
+          <div class="ach-icon">🏆</div>
+          <div class="ach-body">
+            <span class="ach-provider">Competition</span>
+            <h3>Hackathon Participation</h3>
+            <p>Participated in competitive hackathons, developing innovative solutions under pressure.</p>
+          </div>
+          <div class="ach-ribbon"></div>
+        </div>
+      </div>
+
+      <div class="interests-section reveal">
+        <h3 class="interests-title">Interests</h3>
+        <div class="interest-chips">
+          <div class="interest-chip">
+            <span>💡</span> Learning New Tech
+          </div>
+          <div class="interest-chip">
+            <span>📝</span> Research &amp; Content
+          </div>
+          <div class="interest-chip">
+            <span>🧬</span> Healthcare AI
+          </div>
+          <div class="interest-chip">
+            <span>🎤</span> Speech Processing
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Have a project in mind or want to collaborate? Reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item" id="contact-phone">
+            <div class="contact-icon-wrap">📞</div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:9747155858" class="contact-value">9747155858</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-email">
+            <div class="contact-icon-wrap">✉️</div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:manasamanoj1706@gmail.com" class="contact-value">manasamanoj1706@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-linkedin">
+            <div class="contact-icon-wrap">💼</div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/manasa-manoj-47b05030a" target="_blank" rel="noopener" class="contact-value">manasa-manoj-47b05030a</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-github">
+            <div class="contact-icon-wrap">🐙</div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/manasamanoj1706" target="_blank" rel="noopener" class="contact-value">manasamanoj1706</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-location">
+            <div class="contact-icon-wrap">📍</div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Calicut, Kerala – 673104</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submit-btn">
+            <span id="btn-text">Send Message</span>
+          </button>
+          <div id="form-success" class="form-success" style="display:none;">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Manasa Manoj</p>
+      <p class="footer-sub">AI &amp; Data Science Student · Building the Future with Intelligence</p>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/manasa-manoj-47b05030a" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/manasamanoj1706" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:manasamanoj1706@gmail.com">Email</a>
+      </div>
+      <p class="footer-copy">© 2025 Manasa Manoj. Crafted with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
